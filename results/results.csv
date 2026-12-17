@@ -1,0 +1,5 @@
+workload,scheduler,load_imbalance,busy_cv,makespan,speedup,efficiency,throughput,avg_response,avg_turnaround,cpu_util,migrations
+balanced,static,0.2277,0.0134,312,3.8846,0.9712,0.3846,45.5333,164.9417,97.1154,0
+balanced,dynamic,0.1956,0.0096,312,3.8846,0.9712,0.3846,46.4333,169.3,97.7564,8
+skewed,static,1.4566,0.2266,488,2.9918,0.748,0.2459,26.2583,107.2333,74.7951,0
+skewed,dynamic,0.3053,0.0129,377,3.8727,0.9682,0.3183,27.5333,104.175,97.679,13
